@@ -1,1 +1,1 @@
-test3
+© 2022 by THRIVE™, a for-profit, world-wide organization. 
